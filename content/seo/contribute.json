@@ -1,0 +1,26 @@
+{
+  "title": "Contribute — Shokti",
+  "description": "Send a verified contribution by bKash, Nagad, Rocket or bank transfer. Choose your campaigns, add an optional tip and hand the TrxID to the organiser on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/31679274/pexels-photo-31679274.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Contribute — Shokti",
+    "description": "Support one or several verified campaigns in a single WhatsApp message.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Contribute — Shokti",
+    "description": "Support verified campaigns by bKash, Nagad, Rocket or bank."
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFFFFF\" id=\"meta-theme-color\">"
+  ]
+}

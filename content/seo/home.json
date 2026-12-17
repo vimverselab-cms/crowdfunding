@@ -1,0 +1,86 @@
+{
+  "title": "Shokti — Crowdfunding for medical, education and community causes",
+  "description": "Shokti is a verified crowdfunding platform for Bangladesh. Support medical treatment, student fees, flood relief and community projects — or start a campaign of your own.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/31679274/pexels-photo-31679274.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Shokti — Small gifts. Big change.",
+    "description": "Verified campaigns for medical treatment, education, emergency relief and community projects across Bangladesh. Give directly, follow every update.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Shokti — Small gifts. Big change.",
+    "description": "Verified crowdfunding for Bangladesh. Give directly and follow every update."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://shokti.org/#org",
+        "name": "Shokti",
+        "slogan": "Small gifts. Big change.",
+        "url": "https://shokti.org/",
+        "logo": "https://shokti.org/assets/img/logo-light.svg",
+        "email": "hello@shokti.org",
+        "telephone": "+8801817807594",
+        "areaServed": "Bangladesh",
+        "description": "A verified crowdfunding platform for medical, education, emergency and community campaigns in Bangladesh."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://shokti.org/#website",
+        "url": "https://shokti.org/",
+        "name": "Shokti",
+        "publisher": {
+          "@id": "https://shokti.org/#org"
+        },
+        "inLanguage": "en-BD",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://shokti.org/index.html?q={search_term_string}#explore",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I know a campaign is real?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every campaign is reviewed before it goes live. We check the beneficiary's identity, the organiser's phone number and supporting documents such as hospital papers, admission letters or union parishad lists."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where does my money go?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You pay the organiser directly through bKash, Nagad, Rocket or a bank transfer. Shokti does not hold your contribution. An optional tip of 0%, 5% or 10% supports verification and payment fees."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I contribute anonymously?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Tick 'Show me as anonymous' on the contribute page and your name will not appear in the public supporter list."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFFFFF\" id=\"meta-theme-color\">"
+  ]
+}

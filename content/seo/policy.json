@@ -1,0 +1,26 @@
+{
+  "title": "Policies — Shokti",
+  "description": "Shokti's privacy, terms, refund and campaign update policies, written in plain language for supporters and organisers in Bangladesh.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/31679274/pexels-photo-31679274.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Policies — Shokti",
+    "description": "Privacy, terms, refunds and campaign update rules in plain language.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Policies — Shokti",
+    "description": "Privacy, terms, refunds and campaign update rules."
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFFFFF\" id=\"meta-theme-color\">"
+  ]
+}

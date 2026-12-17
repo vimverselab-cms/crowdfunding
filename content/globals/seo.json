@@ -1,0 +1,10 @@
+{
+  "siteName": "Shokti",
+  "titleTemplate": "%s · Shokti",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Shokti",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}

@@ -1,0 +1,46 @@
+{
+  "text": "",
+  "columns": [
+    {
+      "title": "Pages",
+      "links": [
+        {
+          "text": "Campaign",
+          "href": "/campaign",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Contribute",
+          "href": "/contribute",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Home",
+          "href": "/",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Policy",
+          "href": "/policy",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Start",
+          "href": "/start",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    }
+  ],
+  "copyright": "© Shokti"
+}

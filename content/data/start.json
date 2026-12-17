@@ -1,0 +1,475 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Every campaign manually verified",
+  "text2": "100% of your gift reaches the campaign",
+  "text3": "Receipts posted after every spend",
+  "text4": "Updates straight to WhatsApp",
+  "text5": "Every campaign manually verified",
+  "text6": "100% of your gift reaches the campaign",
+  "text7": "Receipts posted after every spend",
+  "text8": "Updates straight to WhatsApp",
+  "image1": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "image2": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text9": "Shokti",
+  "text10": "Small gifts. Big change.",
+  "link2": {
+    "text": "Explore",
+    "href": "/#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Categories",
+    "href": "/#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Stories",
+    "href": "/#stories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text11": "Bag",
+  "text12": "0",
+  "link6": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image3": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "image4": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text13": "Shokti",
+  "link7": {
+    "text": "Explore campaigns",
+    "href": "/#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Browse by cause",
+    "href": "/#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Success stories",
+    "href": "/#stories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Ask us on WhatsApp",
+    "href": "https://wa.me/8801817807594?text=Hi%2C%20I%20want%20to%20know%20about%20fundraising",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text14": "Switch theme",
+  "link13": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text15": "Start a campaign",
+  "text16": "For organisers",
+  "text17": "Tell us what",
+  "text18": "cannot wait.",
+  "text19": "Five short steps, one WhatsApp message. We verify every request by phone and documents before it goes live — usually within 48 hours.",
+  "text20": "48-hour verification",
+  "text21": "No commission",
+  "text22": "Draft saves as you type",
+  "text23": "Step 1 of 5",
+  "text24": "Draft saves automatically",
+  "text25": "Start over",
+  "text26": "First, about you.",
+  "text27": "We need one person we can call. This person becomes the campaign organiser and receives the contributions directly.",
+  "text28": "Your full name",
+  "text29": "Phone number",
+  "text30": "We call this number during verification. It is never published.",
+  "text31": "Email",
+  "text32": "(optional)",
+  "text33": "Your relationship to the beneficiary",
+  "text34": "Choose one",
+  "text35": "I am the beneficiary",
+  "text36": "Family member",
+  "text37": "Friend",
+  "text38": "Colleague",
+  "text39": "Community member",
+  "text40": "Teacher or doctor",
+  "text41": "Local organisation",
+  "text42": "Step 1 of 5",
+  "text43": "Continue",
+  "text44": "What are you raising for?",
+  "text45": "A clear title and a realistic goal help people decide in seconds. You can change the details before publishing.",
+  "text46": "Campaign title",
+  "text47": "Keep it specific and human. A name and a need work better than a slogan.",
+  "text48": "Category",
+  "text49": "Choose a category",
+  "text50": "Goal amount (৳)",
+  "text51": "Minimum ৳5,000. Set a goal you can explain line by line.",
+  "text52": "Deadline",
+  "text53": "Most campaigns run for 30–60 days. Choose a realistic end date.",
+  "text54": "District",
+  "text55": "Choose a district",
+  "text56": "Area, thana or village",
+  "text57": "(optional)",
+  "text58": "Back",
+  "text59": "Continue",
+  "text60": "The story and the budget.",
+  "text61": "Write like you are telling a neighbour. Then show exactly where the money will go — supporters trust a plan more than an adjective.",
+  "text62": "The story",
+  "text63": "(120–1000 characters)",
+  "text64": "0 / 1000",
+  "text65": "Include names (with permission), dates, the hospital or school, and what happens if the goal is not met.",
+  "text66": "Budget breakdown",
+  "text67": "Add a line",
+  "text68": "Budget total",
+  "text69": "· compared with your goal",
+  "text70": "৳0",
+  "text71": "Add at least one line. The total should be close to your goal.",
+  "text72": "Back",
+  "text73": "Continue",
+  "text74": "What can you send us?",
+  "text75": "Nothing is uploaded here. On the next step we prepare a WhatsApp message; you send the documents there. We check them before publishing.",
+  "text76": "NID copy",
+  "text77": "— front and back of the organiser's national ID card.",
+  "text78": "Required",
+  "text79": "Medical papers",
+  "text80": "— hospital admission record, prescription, report or consultant letter.",
+  "text81": "School or university letter",
+  "text82": "— admission letter, fee schedule or principal's note.",
+  "text83": "Emergency report",
+  "text84": "— fire service, police, ward member or union parishad damage list.",
+  "text85": "Photos",
+  "text86": "— the beneficiary or the damage, taken recently. Nothing graphic, please.",
+  "text87": "Bills, quotes or estimates",
+  "text88": "— the paper behind your budget lines.",
+  "text89": "Bank or mobile banking details",
+  "text90": "— in the organiser's name, for receiving contributions.",
+  "text91": "I confirm the information is true, I have permission from the beneficiary or their family, and I will post receipt updates after spending.",
+  "text92": "Required",
+  "text93": "Never send PINs, OTPs, card numbers or passwords. We only need the documents listed above and a phone number we can call.",
+  "text94": "Back",
+  "text95": "Review request",
+  "text96": "One last look.",
+  "text97": "This is exactly what we will receive. You can edit any section before sending.",
+  "text98": "Nothing is published or charged here. Your request goes to Shokti on WhatsApp; a team member calls you within 48 hours.",
+  "text99": "Back",
+  "text100": "Send request on WhatsApp",
+  "text101": "By sending you agree to our",
+  "link14": {
+    "text": "organiser terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text102": "and",
+  "link15": {
+    "text": "privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text103": "What happens next",
+  "text104": "1",
+  "text105": "We read your message and call the number above.",
+  "text106": "2",
+  "text107": "You send the documents on WhatsApp; we check them.",
+  "text108": "3",
+  "text109": "We help you tighten the story and budget.",
+  "text110": "4",
+  "text111": "The campaign goes live and you share the link.",
+  "text112": "48 hours",
+  "text113": "is our target, not a promise. Emergency campaigns are reviewed first.",
+  "text114": "A stronger story",
+  "text115": "Lead with one person and one sentence.",
+  "text116": "Say what has already been tried and paid for.",
+  "text117": "Use exact amounts and dates, not “lots” or “soon”.",
+  "text118": "Explain what happens if you raise less than the goal.",
+  "text119": "Need a hand?",
+  "text120": "Send a voice note or call us before you start. We would rather spend ten minutes now than see a campaign struggle later.",
+  "link16": {
+    "text": "Message the team",
+    "href": "https://wa.me/8801817807594?text=Hi%2C%20I%20need%20help%20starting%20a%20fundraiser",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text121": "Sat–Thu, 10am–7pm · +880 1817 807594",
+  "text122": "Requests are free. Shokti does not take a commission from contributions.",
+  "image5": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text123": "Shokti",
+  "text124": "A verified crowdfunding platform for the things that cannot wait — treatment, tuition, a dry roof after the flood. Built in Dhaka, run by people who answer the phone.",
+  "text125": "Explore",
+  "link17": {
+    "text": "Medical campaigns",
+    "href": "/?category=medical#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Education campaigns",
+    "href": "/?category=education#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Emergency relief",
+    "href": "/?category=emergency#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Community projects",
+    "href": "/?category=community#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Animals",
+    "href": "/?category=animals#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Small business",
+    "href": "/?category=business#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text126": "For organisers",
+  "link23": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "How verification works",
+    "href": "/#trust",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Fund release policy",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Writing a good story",
+    "href": "/start#tips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Organiser terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text127": "Help",
+  "link28": {
+    "text": "How to contribute",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Your contribution",
+    "href": "/contribute",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Refund policy",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Frequently asked",
+    "href": "/#stories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text128": "Contact",
+  "text129": "+880 1817 807594",
+  "text130": "WhatsApp — fastest reply",
+  "link33": {
+    "text": "+880 1817 807594",
+    "href": "tel:+8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "hello@shokti.org",
+    "href": "mailto:hello@shokti.org",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text131": "House 18, Road 7,",
+  "text132": "Dhanmondi, Dhaka 1205",
+  "text133": "Sat–Thu, 10am–7pm",
+  "text134": "Start",
+  "text135": "Verify",
+  "text136": "Share",
+  "text137": "Collect",
+  "text138": "Update",
+  "link35": {
+    "text": "Campaign update policy",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text139": "Get campaign updates on WhatsApp",
+  "text140": "One message a week. Verified progress, no forwards, no spam.",
+  "link36": {
+    "text": "Join the list",
+    "href": "https://wa.me/8801817807594?text=Hi%2C%20please%20add%20me%20to%20the%20weekly%20campaign%20updates",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text141": "2026",
+  "text142": "Shokti. Built in Dhaka. All campaign images used with permission.",
+  "link37": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link38": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link39": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link40": {
+    "text": "Updates",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text143": "bKash",
+  "text144": "Nagad",
+  "text145": "Rocket",
+  "text146": "Bank",
+  "link41": {
+    "text": "Back to top",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

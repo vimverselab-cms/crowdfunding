@@ -1,0 +1,26 @@
+{
+  "title": "Campaign — Shokti",
+  "description": "Read the full story, verified documents, budget and recent updates of a Shokti campaign. Give directly by bKash, Nagad, Rocket or bank.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/31679274/pexels-photo-31679274.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Campaign — Shokti",
+    "description": "Verified crowdfunding for Bangladesh. Read the story, budget and updates before you give.",
+    "type": "article"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Campaign — Shokti",
+    "description": "Verified crowdfunding for Bangladesh."
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFFFFF\" id=\"meta-theme-color\">"
+  ]
+}

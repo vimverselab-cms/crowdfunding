@@ -1,0 +1,564 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Every campaign manually verified",
+  "text2": "100% of your gift reaches the campaign",
+  "text3": "Receipts posted after every spend",
+  "text4": "Updates straight to WhatsApp",
+  "text5": "Every campaign manually verified",
+  "text6": "100% of your gift reaches the campaign",
+  "text7": "Receipts posted after every spend",
+  "text8": "Updates straight to WhatsApp",
+  "image1": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "image2": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text9": "Shokti",
+  "text10": "Small gifts. Big change.",
+  "link2": {
+    "text": "Explore",
+    "href": "/#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Categories",
+    "href": "/#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Stories",
+    "href": "/#stories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text11": "Bag",
+  "text12": "0",
+  "link6": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image3": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "image4": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text13": "Shokti",
+  "link7": {
+    "text": "Explore campaigns",
+    "href": "/#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Browse by cause",
+    "href": "/#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Success stories",
+    "href": "/#stories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Ask us on WhatsApp",
+    "href": "https://wa.me/8801817807594?text=Hi%2C%20I%20want%20to%20know%20about%20fundraising",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text14": "Switch theme",
+  "link14": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text15": "Policies",
+  "text16": "Policies",
+  "text17": "The fine print,",
+  "text18": "in plain language.",
+  "text19": "Shokti is a small team in Dhaka. These pages explain what we collect, how verification works, when a contribution can be refunded and what organisers promise when a campaign goes live.",
+  "text20": "Last updated: 14 November 2026 · Questions?",
+  "link15": {
+    "text": "Message us on WhatsApp",
+    "href": "https://wa.me/8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Privacy policy",
+    "href": "#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Terms of use",
+    "href": "#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Refund policy",
+    "href": "#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Updates & delivery",
+    "href": "#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text21": "01 · Privacy",
+  "text22": "Privacy policy",
+  "text23": "Applies to shokti.org and every campaign page. Last updated 14 November 2026.",
+  "text24": "We collect the smallest amount of information needed to verify a campaign and confirm a contribution. We do not sell data, run advertising profiles or share your phone number with other supporters.",
+  "text25": "What we collect",
+  "text26": "Supporters:",
+  "text27": "name, phone number, optional email, optional public message, the campaigns you support, the payment method, the TrxID and the amount.",
+  "text28": "Organisers:",
+  "text29": "name, phone number, relationship to the beneficiary, campaign story and budget, district, and the documents you choose to send us on WhatsApp.",
+  "text30": "Technical:",
+  "text31": "your browser stores your bag, theme, saved details, draft and reference history in",
+  "text32": ". This stays on your device unless you clear it.",
+  "text33": "What we publish",
+  "text34": "On a campaign page we publish the organiser's name and relationship, the beneficiary's name (with permission), the district, the story, budget lines, updates, receipts, recent supporter names and contribution amounts. If you tick “Show me as anonymous”, your name and amount are not listed publicly. The organiser still sees your phone number so they can confirm the payment.",
+  "text35": "We never publish NID numbers, medical records, full phone numbers, bank account numbers or payment PINs. Documents sent on WhatsApp are stored in a restricted folder and are accessible only to the verification team.",
+  "text36": "What we never collect",
+  "text37": "We do not ask for card numbers, CVV codes, bKash/Nagad/Rocket PINs, OTPs or internet banking passwords. If anyone claiming to be from Shokti asks for these, stop and report it to us immediately. The only payment information we need is the TrxID.",
+  "text38": "WhatsApp",
+  "text39": "When you press “Send on WhatsApp”, your device opens WhatsApp with a prepared message. Nothing is sent until you press send inside WhatsApp. WhatsApp processes the message under its own privacy terms. We use the resulting thread to confirm payments, answer questions and share campaign updates.",
+  "text40": "Cookies and local storage",
+  "text41": "This theme does not use advertising cookies or third-party analytics. It uses browser storage for the contribution bag (",
+  "text42": "), saved supporter details (",
+  "text43": "), the campaign draft (",
+  "text44": "), local reference history (",
+  "text45": "), theme preference (",
+  "text46": ") and the “recently viewed” strip (",
+  "text47": "). You can clear these any time from your browser or with the “Clear saved details” button.",
+  "text48": "Third parties",
+  "text49": "We use WhatsApp for messaging, Google Fonts for type, and free stock photography from Pexels for campaign imagery. Campaign photos are illustrative and are credited in",
+  "text50": ". We do not embed social trackers. If we add a payment gateway in future, this page will be updated before it goes live.",
+  "text51": "How long we keep records",
+  "text52": "Contribution records and campaign receipts are kept for three years for accounting and dispute resolution. Verification documents are deleted 12 months after a campaign closes unless there is an open dispute or a legal requirement to keep them. Local browser data remains until you clear it.",
+  "text53": "Your choices",
+  "text54": "Ask us for a copy of the information we hold about you.",
+  "text55": "Ask us to correct a name, phone number or amount.",
+  "text56": "Ask us to delete verification documents that are no longer needed.",
+  "text57": "Withdraw consent for future campaign updates at any time.",
+  "text58": "Contact the privacy lead:",
+  "link20": {
+    "text": "hello@shokti.org",
+    "href": "mailto:hello@shokti.org",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text59": "or",
+  "link21": {
+    "text": "WhatsApp +880 1817 807594",
+    "href": "https://wa.me/8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text60": ". We aim to respond within five working days.",
+  "text61": "02 · Terms",
+  "text62": "Terms of use",
+  "text63": "These terms apply to every visitor, supporter and organiser. Last updated 14 November 2026.",
+  "text64": "Shokti is a listing and verification service. We help organisers tell a clear, documented story. We do not hold contributions, guarantee a campaign's outcome, or act as a bank or payment processor.",
+  "text65": "Using the site",
+  "text66": "You may browse campaigns and share links freely. You may not scrape personal data, impersonate another person, submit false documents, or use the site to collect money for an unlawful purpose. We may remove a campaign or restrict an account if a verification claim cannot be supported.",
+  "text67": "For organisers",
+  "text68": "You must have permission from the beneficiary or their legal guardian to raise funds and publish their story.",
+  "text69": "Every document you send must be genuine and belong to the person named. Altered, borrowed or purchased documents will end the campaign and may be reported.",
+  "text70": "You must use contributions for the stated budget. If plans change, post an update and explain the change before spending.",
+  "text71": "You must post a receipt or spending update at least once every 14 days while a campaign is live, and a final update within 30 days of closing.",
+  "text72": "You are responsible for receiving money in your own bank or mobile banking account. Do not route contributions through a third party.",
+  "text73": "For supporters",
+  "text74": "A contribution is a voluntary gift, not an investment. It does not create equity, entitlement or a guaranteed outcome.",
+  "text75": "You are responsible for entering the correct amount, payment number and TrxID. Check the campaign page and the organiser's name before sending money.",
+  "text76": "We do not collect card details. If you pay by mistake, contact the organiser and us immediately.",
+  "text77": "Public messages are moderated. We remove abusive, defamatory, political or promotional content.",
+  "text78": "Verification is a human process",
+  "text79": "We check identity, documents, phone numbers and budget lines before publishing. Verification reduces risk; it cannot remove it. Plans change, hospitals issue new estimates and families face events nobody can predict. Supporters should read updates and ask questions.",
+  "text80": "Fees",
+  "text81": "Shokti takes no commission from a campaign's contributions. The platform is funded by optional supporter tips (0%, 5% or 10%) and by a disclosed verification fee on large campaigns. The fee, if any, is shown on the campaign page before it is promoted and is never deducted from a contribution without consent.",
+  "text82": "Content and copyright",
+  "text83": "Campaign stories and photographs remain the property of their owners. By publishing, the organiser grants Shokti a non-exclusive licence to display, resize and share that content while the campaign is live and in its public archive. The site design, code and copy are licensed to the theme buyer under the terms of sale.",
+  "text84": "Liability",
+  "text85": "To the extent permitted by law, Shokti is not liable for indirect losses, a campaign's failure to reach its goal, or a dispute between an organiser and a supporter. Nothing in these terms limits liability that cannot be limited under Bangladeshi law.",
+  "text86": "Changes",
+  "text87": "We may update these terms as the service grows. Material changes will be announced on this page and by a campaign update. Continuing to use the site after a change means you accept the new terms.",
+  "text88": "03 · Refunds",
+  "text89": "Refund policy",
+  "text90": "How mistaken, duplicate and cancelled contributions are handled. Last updated 14 November 2026.",
+  "text91": "Contributions go directly to the organiser's bKash, Nagad, Rocket or bank account. Shokti does not hold the money, so a refund is a transfer from the organiser back to the supporter. Our team helps document and follow up every request.",
+  "text92": "Before you contribute",
+  "text93": "Read the budget and the documents note. If a line is unclear, ask the organiser on WhatsApp before sending money.",
+  "text94": "Check the payment number and account name against the campaign page. Do not trust forwarded screenshots.",
+  "text95": "Enter the TrxID carefully. A wrong TrxID delays confirmation.",
+  "text96": "When a refund is considered",
+  "text97": "Duplicate payment:",
+  "text98": "you sent the same amount twice by mistake within 24 hours.",
+  "text99": "Wrong campaign or amount:",
+  "text100": "you paid more than you intended and the organiser has not spent the money.",
+  "text101": "Campaign cancelled before spending:",
+  "text102": "the organiser withdraws the campaign before any funds are used.",
+  "text103": "False documents:",
+  "text104": "verification finds a material misrepresentation before the money is spent.",
+  "text105": "Platform tip error:",
+  "text106": "you were charged a tip you did not select, or the total does not match your message.",
+  "text107": "When a refund is not possible",
+  "text108": "Once money has been spent on the stated purpose — a hospital bill, school fee, tin sheets or medicines — it cannot be refunded. This is true even if the campaign later raises more than its goal. A contribution is a gift, not a purchase. We will always show the receipt that explains where the money went.",
+  "text109": "How to request a refund",
+  "text110": "1.",
+  "text111": "Message us on WhatsApp within 7 days of the payment, quoting the reference ID from the success screen.",
+  "text112": "2.",
+  "text113": "Send a screenshot of the payment confirmation and the TrxID.",
+  "text114": "3.",
+  "text115": "We contact the organiser and check whether the money has been spent.",
+  "text116": "4.",
+  "text117": "If approved, the organiser transfers the amount back within 5 working days and posts a short note in the campaign updates.",
+  "text118": "Platform tips",
+  "text119": "Tips are used to pay for verification and payment fees. If a contribution is refunded because of a campaign cancellation or false documents, the corresponding tip is refunded too. Tips attached to properly completed contributions are non-refundable.",
+  "text120": "Wrong number or fraud",
+  "text121": "If you sent money to a number that is not on the campaign page, contact your mobile banking provider immediately. Shokti cannot reverse a transfer made to a third party. Report the incident to us so we can warn other supporters and, where appropriate, involve law enforcement.",
+  "text122": "Refund requests:",
+  "link22": {
+    "text": "WhatsApp +880 1817 807594",
+    "href": "https://wa.me/8801817807594?text=Hi%2C%20I%20need%20help%20with%20a%20refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "hello@shokti.org",
+    "href": "mailto:hello@shokti.org",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text123": ". Include your reference ID and TrxID; never send your PIN or OTP.",
+  "text124": "04 · Updates & delivery",
+  "text125": "Update & delivery policy",
+  "text126": "What organisers promise to post, and when. Last updated 14 November 2026.",
+  "text127": "A crowdfunding campaign does not deliver a parcel. What it delivers is a paper trail: receipts, photographs and honest updates that show supporters what their money changed. This policy explains the minimum standard.",
+  "text128": "Updates while a campaign is live",
+  "text129": "At least one update every 14 days, even if the news is “we are still waiting for the hospital estimate”.",
+  "text130": "Receipts or invoices for every spend above ৳10,000. Personal details may be redacted; amounts must not be.",
+  "text131": "Photographs of the person or project, with consent. No graphic medical images.",
+  "text132": "A clear note if the goal, budget or deadline changes, posted before the change takes effect.",
+  "text133": "Fund release stages",
+  "text134": "Shokti does not hold funds, so we cannot release them in stages. For campaigns above ৳5,00,000 we ask the organiser to publish a staged spending plan before the page is promoted. The plan names what will be bought first, what will wait, and which receipts supporters should expect. We check that the plan matches the budget and monitor the updates.",
+  "text135": "After the campaign closes",
+  "text136": "A closing update within 7 days: total raised, total spent so far, and what happens next.",
+  "text137": "A final receipt pack within 30 days of the last spend.",
+  "text138": "Any unspent money is either returned to supporters (see the",
+  "link24": {
+    "text": "refund policy",
+    "href": "#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text139": ") or, with written consent from the major supporters, moved to a named related purpose.",
+  "text140": "The campaign page stays online as a public record. It is not deleted.",
+  "text141": "If updates stop",
+  "text142": "We contact the organiser on day 14 and day 21. If there is no response by day 30, the campaign is paused, new contributions are disabled and a notice is added to the page. We will tell supporters what we know and what we are doing. Organisers who repeatedly miss updates are not allowed to start another campaign.",
+  "text143": "Emergency campaigns",
+  "text144": "Flood, fire and cyclone campaigns may spend money within hours. For these, the organiser posts a same-day purchase note and uploads receipts as soon as the market or supplier provides them. The 14-day rule is a minimum, not a target.",
+  "text145": "Your privacy in updates",
+  "text146": "Organisers must obtain consent before posting a beneficiary's face, medical details or home address. Supporters' names are never included in update photographs without permission. If you want a photo or message removed, contact us and we will act within two working days.",
+  "text147": "Report a missing update:",
+  "link25": {
+    "text": "WhatsApp +880 1817 807594",
+    "href": "https://wa.me/8801817807594?text=Hi%2C%20a%20campaign%20I%20supported%20has%20not%20posted%20an%20update",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text148": "with the campaign link and your reference ID.",
+  "image5": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text149": "Shokti",
+  "text150": "A verified crowdfunding platform for the things that cannot wait — treatment, tuition, a dry roof after the flood. Built in Dhaka, run by people who answer the phone.",
+  "text151": "Explore",
+  "link26": {
+    "text": "Medical campaigns",
+    "href": "/?category=medical#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Education campaigns",
+    "href": "/?category=education#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Emergency relief",
+    "href": "/?category=emergency#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Community projects",
+    "href": "/?category=community#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Animals",
+    "href": "/?category=animals#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Small business",
+    "href": "/?category=business#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text152": "For organisers",
+  "link32": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "How verification works",
+    "href": "/#trust",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Fund release policy",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Writing a good story",
+    "href": "/start#tips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Organiser terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text153": "Help",
+  "link37": {
+    "text": "How to contribute",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link38": {
+    "text": "Your contribution",
+    "href": "/contribute",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link39": {
+    "text": "Refund policy",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link40": {
+    "text": "Frequently asked",
+    "href": "/#stories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link41": {
+    "text": "Privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text154": "Contact",
+  "text155": "+880 1817 807594",
+  "text156": "WhatsApp — fastest reply",
+  "link42": {
+    "text": "+880 1817 807594",
+    "href": "tel:+8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link43": {
+    "text": "hello@shokti.org",
+    "href": "mailto:hello@shokti.org",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text157": "House 18, Road 7,",
+  "text158": "Dhanmondi, Dhaka 1205",
+  "text159": "Sat–Thu, 10am–7pm",
+  "text160": "Start",
+  "text161": "Verify",
+  "text162": "Share",
+  "text163": "Collect",
+  "text164": "Update",
+  "link44": {
+    "text": "Campaign update policy",
+    "href": "#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text165": "Get campaign updates on WhatsApp",
+  "text166": "One message a week. Verified progress, no forwards, no spam.",
+  "link45": {
+    "text": "Join the list",
+    "href": "https://wa.me/8801817807594?text=Hi%2C%20please%20add%20me%20to%20the%20weekly%20campaign%20updates",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text167": "2026",
+  "text168": "Shokti. Built in Dhaka. All campaign images used with permission.",
+  "link46": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link47": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link48": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link49": {
+    "text": "Updates",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text169": "bKash",
+  "text170": "Nagad",
+  "text171": "Rocket",
+  "text172": "Bank",
+  "link50": {
+    "text": "Back to top",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

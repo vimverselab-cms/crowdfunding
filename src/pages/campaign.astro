@@ -1,0 +1,280 @@
+---
+// Migrated from campaign.html. Texts, links and images live in content/data/campaign.json.
+import data from '../../content/data/campaign.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/campaign.json"
+  theme={{
+    lang: "en",
+    htmlAttrs: {"dir":"ltr"},
+    bodyAttrs: {"class":"has-mobile-bar bg-bg font-sans text-ink","id":"top"},
+    styles: ["https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600;700&display=swap","/assets/css/style.css","/theme-bridge.css"],
+    channels: {"selector":"html:root:not(.dark):not([data-theme='dark'])","vars":{"primary":"primary","bg":"background","surface":"surface","surface-2":"surfaceAlt","text":"text","muted":"muted","border":"border"}},
+  }}
+>
+  <Fragment slot="head">
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+    <script is:inline src="/assets/js/config.js"></script>
+    <script is:inline>
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          bg: "rgb(var(--bg) / <alpha-value>)",
+          surface: "rgb(var(--surface) / <alpha-value>)",
+          surface2: "rgb(var(--surface-2) / <alpha-value>)",
+          ink: "rgb(var(--text) / <alpha-value>)",
+          muted: "rgb(var(--muted) / <alpha-value>)",
+          line: "rgb(var(--border) / <alpha-value>)",
+          primary: "rgb(var(--primary) / <alpha-value>)",
+          primaryDeep: "rgb(var(--primary-deep) / <alpha-value>)",
+          accent: "rgb(var(--accent) / <alpha-value>)",
+          accentDeep: "rgb(var(--accent-deep) / <alpha-value>)",
+          sun: "rgb(var(--sun) / <alpha-value>)",
+          danger: "rgb(var(--danger) / <alpha-value>)",
+          footer: "rgb(var(--footer) / <alpha-value>)"
+        },
+        fontFamily: {
+          display: ['"Bricolage Grotesque"', "ui-sans-serif", "system-ui", "sans-serif"],
+          sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"]
+        },
+        boxShadow: { soft: "var(--shadow-soft)", lift: "var(--shadow-lift)", glow: "var(--shadow-glow)" },
+        transitionTimingFunction: { smooth: "cubic-bezier(.22,1,.36,1)" }
+      }
+    }
+  };
+</script>
+    <script is:inline>
+  (function () {
+    var key = (window.CONFIG && CONFIG.storageKeys && CONFIG.storageKeys.theme) || "cf.theme.v1";
+    var saved = null;
+    try { saved = localStorage.getItem(key); } catch (err) {}
+    var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var root = document.documentElement;
+    root.classList.toggle("dark", dark);
+    root.style.colorScheme = dark ? "dark" : "light";
+    var meta = document.getElementById("meta-theme-color");
+    if (meta) meta.setAttribute("content", dark ? "#070B16" : "#FFFFFF");
+  })();
+</script>
+  </Fragment>
+
+
+<a {...cms.field('link1', 'link', { class: "sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[150] focus:rounded-lg focus:bg-ink focus:px-4 focus:py-3 focus:text-sm focus:font-semibold focus:text-bg" })}><span data-cms-text>{cms.text('link1.text')}</span></a>
+
+<div class="announce" role="region" aria-label="Platform announcements">
+  <div class="marquee">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span class="marquee-item"><i data-lucide="badge-check"></i> <span {...cms.field('text1', 'text')}>{cms.text('text1')}</span></span>
+        <span class="marquee-item"><i data-lucide="arrow-right-left"></i> <span {...cms.field('text2', 'text')}>{cms.text('text2')}</span></span>
+        <span class="marquee-item"><i data-lucide="receipt-text"></i> <span {...cms.field('text3', 'text')}>{cms.text('text3')}</span></span>
+        <span class="marquee-item"><i data-lucide="message-circle"></i> <span {...cms.field('text4', 'text')}>{cms.text('text4')}</span></span>
+      </div>
+      <div class="marquee-group" aria-hidden="true">
+        <span class="marquee-item"><i data-lucide="badge-check"></i> <span {...cms.field('text5', 'text')}>{cms.text('text5')}</span></span>
+        <span class="marquee-item"><i data-lucide="arrow-right-left"></i> <span {...cms.field('text6', 'text')}>{cms.text('text6')}</span></span>
+        <span class="marquee-item"><i data-lucide="receipt-text"></i> <span {...cms.field('text7', 'text')}>{cms.text('text7')}</span></span>
+        <span class="marquee-item"><i data-lucide="message-circle"></i> <span {...cms.field('text8', 'text')}>{cms.text('text8')}</span></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-bar">
+      <button type="button" class="icon-btn -ml-2 lg:hidden" data-menu-open="" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i data-lucide="menu"></i>
+      </button>
+      <a href="/" class="brand" aria-label="Shokti home">
+        <img onerror="this.onerror=null;this.src='/assets/img/favicon.svg'" {...cms.field('image1', 'image', { class: "brand-mark logo-light" })} />
+        <img onerror="this.onerror=null;this.src='/assets/img/favicon.svg'" {...cms.field('image2', 'image', { class: "brand-mark logo-dark" })} />
+        <span class="brand-text"><span {...cms.field('text9', 'text')}>{cms.text('text9')}</span><span class="brand-dot">.</span></span>
+        <span data-tagline="" {...cms.field('text10', 'text', { class: "brand-sub" })}>{cms.text('text10')}</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary">
+        <a {...cms.field('link2', 'link')}><span data-cms-text>{cms.text('link2.text')}</span></a>
+        <a {...cms.field('link3', 'link')}><span data-cms-text>{cms.text('link3.text')}</span></a>
+        <a {...cms.field('link4', 'link')}><span data-cms-text>{cms.text('link4.text')}</span></a>
+        <a {...cms.field('link5', 'link')}><span data-cms-text>{cms.text('link5.text')}</span></a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle="" aria-label="Switch to dark theme" aria-pressed="false">
+          <i data-lucide="sun" class="theme-sun"></i>
+          <i data-lucide="moon" class="theme-moon"></i>
+        </button>
+        <button type="button" class="bag-btn" data-bag-open="" aria-label="Open contribution bag">
+          <i data-lucide="hand-heart"></i>
+          <span {...cms.field('text11', 'text', { class: "bag-label" })}>{cms.text('text11')}</span>
+          <span data-bag-badge="" hidden="" {...cms.field('text12', 'text', { class: "bag-badge" })}>{cms.text('text12')}</span>
+        </button>
+        <a {...cms.field('link6', 'link', { class: "btn btn-primary btn-sm header-cta" })}><span data-cms-text>{cms.text('link6.text')}</span> <i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="mobile-menu" class="mobile-menu lg:hidden" role="dialog" aria-modal="true" aria-label="Site menu" aria-hidden="true">
+  <div class="wrap flex min-h-full flex-col">
+    <div class="mobile-menu-top">
+      <a href="/" class="brand" aria-label="Shokti home">
+        <img onerror="this.onerror=null;this.src='/assets/img/favicon.svg'" {...cms.field('image3', 'image', { class: "brand-mark logo-light" })} />
+        <img onerror="this.onerror=null;this.src='/assets/img/favicon.svg'" {...cms.field('image4', 'image', { class: "brand-mark logo-dark" })} />
+        <span class="brand-text"><span {...cms.field('text13', 'text')}>{cms.text('text13')}</span><span class="brand-dot">.</span></span>
+      </a>
+      <button type="button" class="icon-btn" data-menu-close="" aria-label="Close menu"><i data-lucide="x"></i></button>
+    </div>
+    <nav aria-label="Mobile primary">
+      <a data-menu-close-link="" {...cms.field('link7', 'link')}><span data-cms-text>{cms.text('link7.text')}</span> <i data-lucide="arrow-up-right" class="h-5 w-5 text-muted"></i></a>
+      <a data-menu-close-link="" {...cms.field('link8', 'link')}><span data-cms-text>{cms.text('link8.text')}</span> <i data-lucide="arrow-up-right" class="h-5 w-5 text-muted"></i></a>
+      <a data-menu-close-link="" {...cms.field('link9', 'link')}><span data-cms-text>{cms.text('link9.text')}</span> <i data-lucide="arrow-up-right" class="h-5 w-5 text-muted"></i></a>
+      <a data-menu-close-link="" {...cms.field('link10', 'link')}><span data-cms-text>{cms.text('link10.text')}</span> <i data-lucide="arrow-up-right" class="h-5 w-5 text-muted"></i></a>
+      <a {...cms.field('link11', 'link')}><span data-cms-text>{cms.text('link11.text')}</span> <i data-lucide="arrow-up-right" class="h-5 w-5 text-muted"></i></a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a {...cms.field('link12', 'link', { class: "btn btn-primary btn-block" })}><span data-cms-text>{cms.text('link12.text')}</span> <i data-lucide="arrow-right"></i></a>
+      <a {...cms.field('link13', 'link', { class: "btn btn-ghost btn-block" })}><i data-lucide="message-circle"></i> <span data-cms-text>{cms.text('link13.text')}</span></a>
+      <div class="mobile-menu-meta">
+        <span {...cms.field('text14', 'text')}>{cms.text('text14')}</span>
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle="" aria-label="Switch to dark theme" aria-pressed="false">
+          <i data-lucide="sun" class="theme-sun"></i>
+          <i data-lucide="moon" class="theme-moon"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="breadcrumb" id="crumb" aria-label="Breadcrumb">
+      <a {...cms.field('link14', 'link')}><span data-cms-text>{cms.text('link14.text')}</span></a>
+      <i data-lucide="chevron-right"></i>
+      <a {...cms.field('link15', 'link')}><span data-cms-text>{cms.text('link15.text')}</span></a>
+      <i data-lucide="chevron-right"></i>
+      <span {...cms.field('text15', 'text')}>{cms.text('text15')}</span>
+    </nav>
+
+    <div id="campaign-app">
+      <div class="page-empty">
+        <span class="pe-icon"><i data-lucide="loader-circle" class="h-6 w-6"></i></span>
+        <h1 {...cms.field('text16', 'text')}>{cms.text('text16')}</h1>
+        <p {...cms.field('text17', 'text')}>{cms.text('text17')}</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Campaign photo viewer" aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo viewer"><i data-lucide="x" class="h-5 w-5"></i></button>
+    <button type="button" class="lightbox-arrow prev" id="lightbox-prev" aria-label="Previous photo"><i data-lucide="chevron-left" class="h-5 w-5"></i></button>
+    <img id="lightbox-img" {...cms.field('image5', 'image')} />
+    <button type="button" class="lightbox-arrow next" id="lightbox-next" aria-label="Next photo"><i data-lucide="chevron-right" class="h-5 w-5"></i></button>
+    <span id="lightbox-count" {...cms.field('text18', 'text', { class: "lightbox-count" })}>{cms.text('text18')}</span>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a href="/" class="brand" aria-label="Shokti home">
+          <img onerror="this.onerror=null;this.src='/assets/img/favicon.svg'" {...cms.field('image6', 'image', { class: "brand-mark" })} />
+          <span class="brand-text"><span {...cms.field('text19', 'text')}>{cms.text('text19')}</span><span class="brand-dot">.</span></span>
+        </a>
+        <p {...cms.field('text20', 'text')}>{cms.text('text20')}</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Shokti on Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="Shokti on Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="Shokti on YouTube"><i data-lucide="youtube"></i></a>
+          <a href="#" aria-label="Shokti on TikTok"><i data-lucide="music-2"></i></a>
+          <a href="https://wa.me/8801817807594" target="_blank" rel="noopener" aria-label="Shokti on WhatsApp"><i data-lucide="message-circle"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h2 {...cms.field('text21', 'text')}>{cms.text('text21')}</h2>
+        <ul>
+          <li><a {...cms.field('link16', 'link')}><span data-cms-text>{cms.text('link16.text')}</span></a></li>
+          <li><a {...cms.field('link17', 'link')}><span data-cms-text>{cms.text('link17.text')}</span></a></li>
+          <li><a {...cms.field('link18', 'link')}><span data-cms-text>{cms.text('link18.text')}</span></a></li>
+          <li><a {...cms.field('link19', 'link')}><span data-cms-text>{cms.text('link19.text')}</span></a></li>
+          <li><a {...cms.field('link20', 'link')}><span data-cms-text>{cms.text('link20.text')}</span></a></li>
+          <li><a {...cms.field('link21', 'link')}><span data-cms-text>{cms.text('link21.text')}</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 {...cms.field('text22', 'text')}>{cms.text('text22')}</h2>
+        <ul>
+          <li><a {...cms.field('link22', 'link')}><span data-cms-text>{cms.text('link22.text')}</span></a></li>
+          <li><a {...cms.field('link23', 'link')}><span data-cms-text>{cms.text('link23.text')}</span></a></li>
+          <li><a {...cms.field('link24', 'link')}><span data-cms-text>{cms.text('link24.text')}</span></a></li>
+          <li><a {...cms.field('link25', 'link')}><span data-cms-text>{cms.text('link25.text')}</span></a></li>
+          <li><a {...cms.field('link26', 'link')}><span data-cms-text>{cms.text('link26.text')}</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 {...cms.field('text23', 'text')}>{cms.text('text23')}</h2>
+        <ul>
+          <li><a {...cms.field('link27', 'link')}><span data-cms-text>{cms.text('link27.text')}</span></a></li>
+          <li><a {...cms.field('link28', 'link')}><span data-cms-text>{cms.text('link28.text')}</span></a></li>
+          <li><a {...cms.field('link29', 'link')}><span data-cms-text>{cms.text('link29.text')}</span></a></li>
+          <li><a {...cms.field('link30', 'link')}><span data-cms-text>{cms.text('link30.text')}</span></a></li>
+          <li><a {...cms.field('link31', 'link')}><span data-cms-text>{cms.text('link31.text')}</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h2 {...cms.field('text24', 'text')}>{cms.text('text24')}</h2>
+        <div><i data-lucide="message-circle"></i><a href="https://wa.me/8801817807594" target="_blank" rel="noopener"><span data-cfg-phone="" {...cms.field('text25', 'text')}>{cms.text('text25')}</span><br /><span {...cms.field('text26', 'text', { class: "text-white/40" })}>{cms.text('text26')}</span></a></div>
+        <div><i data-lucide="phone"></i><a {...cms.field('link32', 'link')}><span data-cms-text>{cms.text('link32.text')}</span></a></div>
+        <div><i data-lucide="mail"></i><a {...cms.field('link33', 'link')}><span data-cms-text>{cms.text('link33.text')}</span></a></div>
+        <div><i data-lucide="map-pin"></i><span><span {...cms.field('text27', 'text')}>{cms.text('text27')}</span><br /><span {...cms.field('text28', 'text')}>{cms.text('text28')}</span></span></div>
+        <div><i data-lucide="clock"></i><span {...cms.field('text29', 'text')}>{cms.text('text29')}</span></div>
+      </div>
+    </div>
+    <div class="footer-strip">
+      <span class="footer-strip-steps">
+        <span {...cms.field('text30', 'text')}>{cms.text('text30')}</span><i data-lucide="arrow-right"></i>
+        <span {...cms.field('text31', 'text')}>{cms.text('text31')}</span><i data-lucide="arrow-right"></i>
+        <span {...cms.field('text32', 'text')}>{cms.text('text32')}</span><i data-lucide="arrow-right"></i>
+        <span {...cms.field('text33', 'text')}>{cms.text('text33')}</span><i data-lucide="arrow-right"></i>
+        <span {...cms.field('text34', 'text')}>{cms.text('text34')}</span>
+      </span>
+      <a {...cms.field('link34', 'link', { class: "text-[10.5px] font-semibold text-white/70 hover:text-sun" })}><span data-cms-text>{cms.text('link34.text')}</span> <i data-lucide="arrow-up-right" class="inline h-3 w-3"></i></a>
+    </div>
+    <div class="footer-cta">
+      <div>
+        <strong {...cms.field('text35', 'text')}>{cms.text('text35')}</strong>
+        <span {...cms.field('text36', 'text')}>{cms.text('text36')}</span>
+      </div>
+      <a {...cms.field('link35', 'link', { class: "btn btn-whatsapp btn-sm" })}><i data-lucide="message-circle"></i> <span data-cms-text>{cms.text('link35.text')}</span></a>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-year="" {...cms.field('text37', 'text')}>{cms.text('text37')}</span> <span {...cms.field('text38', 'text')}>{cms.text('text38')}</span></p>
+      <div class="footer-links">
+        <a {...cms.field('link36', 'link')}><span data-cms-text>{cms.text('link36.text')}</span></a>
+        <a {...cms.field('link37', 'link')}><span data-cms-text>{cms.text('link37.text')}</span></a>
+        <a {...cms.field('link38', 'link')}><span data-cms-text>{cms.text('link38.text')}</span></a>
+        <a {...cms.field('link39', 'link')}><span data-cms-text>{cms.text('link39.text')}</span></a>
+      </div>
+      <div class="pay-chips" aria-label="Payment methods">
+        <span {...cms.field('text39', 'text', { class: "pay-chip" })}>{cms.text('text39')}</span><span {...cms.field('text40', 'text', { class: "pay-chip" })}>{cms.text('text40')}</span><span {...cms.field('text41', 'text', { class: "pay-chip" })}>{cms.text('text41')}</span><span {...cms.field('text42', 'text', { class: "pay-chip" })}>{cms.text('text42')}</span>
+      </div>
+      <a data-to-top="" {...cms.field('link40', 'link', { class: "to-top" })}><span data-cms-text>{cms.text('link40.text')}</span> <i data-lucide="arrow-up"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script is:inline src="/assets/js/campaigns.js"></script>
+<script is:inline src="/assets/js/store.js"></script>
+<script is:inline src="/assets/js/campaign.js"></script>
+
+
+
+</BaseLayout>

@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#4f46e5",
+    "primaryContrast": "#ffffff",
+    "background": "#ffffff",
+    "surface": "#f8fafc",
+    "surfaceAlt": "#f1f5f9",
+    "text": "#0f172a",
+    "muted": "#64748b",
+    "border": "#e2e8f0"
+  },
+  "fonts": {
+    "heading": "'\"Bricolage Grotesque\"', 'ui-sans-serif', system-ui, sans-serif",
+    "body": "'Inter', 'ui-sans-serif', system-ui, sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

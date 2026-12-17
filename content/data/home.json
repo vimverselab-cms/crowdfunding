@@ -1,0 +1,553 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Every campaign manually verified",
+  "text2": "100% of your gift reaches the campaign",
+  "text3": "Receipts posted after every spend",
+  "text4": "Updates straight to WhatsApp",
+  "text5": "Every campaign manually verified",
+  "text6": "100% of your gift reaches the campaign",
+  "text7": "Receipts posted after every spend",
+  "text8": "Updates straight to WhatsApp",
+  "image1": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "image2": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text9": "Shokti",
+  "text10": "Small gifts. Big change.",
+  "link2": {
+    "text": "Explore",
+    "href": "#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Categories",
+    "href": "#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "How it works",
+    "href": "#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Stories",
+    "href": "#stories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text11": "Bag",
+  "text12": "0",
+  "link6": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image3": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "image4": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text13": "Shokti",
+  "link7": {
+    "text": "Explore campaigns",
+    "href": "#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Browse by cause",
+    "href": "#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "How it works",
+    "href": "#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Success stories",
+    "href": "#stories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Ask us on WhatsApp",
+    "href": "https://wa.me/8801817807594?text=Hi%2C%20I%20want%20to%20know%20about%20fundraising",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text14": "Switch theme",
+  "text15": "13",
+  "text16": "verified campaigns live",
+  "text17": "Small gifts.",
+  "text18": "Big change.",
+  "text19": "A hospital bill, a semester fee, a roof after the flood. Give directly to a verified family or project in Bangladesh — and watch the update land.",
+  "link14": {
+    "text": "Find a cause",
+    "href": "#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image5": {
+    "src": "https://i.pravatar.cc/64?img=32",
+    "alt": "",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "lazy"
+  },
+  "image6": {
+    "src": "https://i.pravatar.cc/64?img=12",
+    "alt": "",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "lazy"
+  },
+  "image7": {
+    "src": "https://i.pravatar.cc/64?img=45",
+    "alt": "",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "lazy"
+  },
+  "image8": {
+    "src": "https://i.pravatar.cc/64?img=59",
+    "alt": "",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "lazy"
+  },
+  "text20": "9,993",
+  "text21": "neighbours",
+  "text22": "have given this year.",
+  "text23": "No commission. No middleman.",
+  "text24": "৳70,02,500",
+  "text25": "Raised by the community",
+  "text26": "13",
+  "text27": "Live campaigns",
+  "text28": "48",
+  "text29": "hr",
+  "text30": "Average verification",
+  "text31": "Manually verified",
+  "text32": "100% to the campaign",
+  "text33": "Browse by cause",
+  "text34": "What do you want to change?",
+  "link16": {
+    "text": "See all campaigns",
+    "href": "#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text35": "Featured & urgent",
+  "text36": "The next few days",
+  "text37": "matter most.",
+  "text38": "Close to the finish line, or running out of time. These are the campaigns where a small push changes everything.",
+  "text39": "Scroll sideways. Every card opens the full story, budget and recent updates.",
+  "text40": "Explore every campaign",
+  "text41": "Find the one",
+  "text42": "that stays with you.",
+  "text43": "Search by name, place or need. Filter by cause, district, or the campaigns closest to their goal.",
+  "text44": "13",
+  "text45": "live campaigns",
+  "text46": "All categories",
+  "text47": "All districts",
+  "text48": "Recommended",
+  "text49": "Most funded",
+  "text50": "Ending soon",
+  "text51": "Largest goal",
+  "text52": "Almost funded",
+  "text53": "Ending in 14 days",
+  "text54": "Reset filters",
+  "text55": "Loading campaigns…",
+  "text56": "All documents checked by a human",
+  "text57": "Show more campaigns",
+  "text58": "How Shokti works",
+  "text59": "Start. Verify. Share.",
+  "text60": "Collect. Update.",
+  "text61": "Five steps, each with a human on the other end. No algorithms deciding who deserves help.",
+  "link17": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text62": "01",
+  "text63": "Start",
+  "text64": "Tell us who you are, who needs help, how much and by when. The form takes about ten minutes and saves as you go.",
+  "text65": "10 min form",
+  "text66": "02",
+  "text67": "Verify",
+  "text68": "We call the organiser and check papers: hospital records, admission letters, fire reports or union parishad lists.",
+  "text69": "48 hours",
+  "text70": "03",
+  "text71": "Share",
+  "text72": "Your campaign page goes live with a share kit for WhatsApp, Facebook and email. Most support comes from people two steps away.",
+  "text73": "Share kit",
+  "text74": "04",
+  "text75": "Collect",
+  "text76": "Supporters pay you directly by bKash, Nagad, Rocket or bank and send the TrxID. You log each contribution on WhatsApp.",
+  "text77": "No commission",
+  "text78": "05",
+  "text79": "Update",
+  "text80": "Post receipts and photos after every spend. Updates are what turn a one-time gift into a community that stays.",
+  "text81": "Receipts",
+  "image9": {
+    "src": "https://images.pexels.com/photos/31679274/pexels-photo-31679274.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "alt": "A circle of hands stacked together, showing community support",
+    "title": null,
+    "width": 1200,
+    "height": 900,
+    "loading": "lazy"
+  },
+  "text82": "Verified by people, not bots",
+  "text83": "93%",
+  "text84": "of campaigns hit their goal",
+  "text85": "Trust, built in the open",
+  "text86": "Someone checks.",
+  "text87": "Every single time.",
+  "text88": "A crowdfunding page is a promise. We treat verification as the product, not a badge on the corner.",
+  "text89": "Documents checked by hand",
+  "text90": "Hospital papers, admission letters, fire reports and beneficiary lists are read by our team before publishing.",
+  "text91": "Two phone calls, minimum",
+  "text92": "We speak to the organiser and, where possible, the hospital, school or ward office named in the application.",
+  "text93": "Money goes straight to the organiser",
+  "text94": "Shokti does not hold contributions. You pay the family or project directly and log the TrxID with us.",
+  "text95": "Large campaigns, staged release",
+  "text96": "Above ৳5 lakh, organisers post a spending plan and receipt updates before the next release is promoted.",
+  "text97": "48h",
+  "text98": "Verification",
+  "text99": "6",
+  "text100": "Checks per campaign",
+  "text101": "0%",
+  "text102": "Commission on gifts",
+  "text103": "Success stories",
+  "text104": "What happens after",
+  "text105": "the goal is met.",
+  "text106": "Four campaigns, four endings that were not guaranteed. Tap or hover a card to see the other side.",
+  "link18": {
+    "text": "Find a campaign to back",
+    "href": "#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text107": "Hover, focus or tap to flip each card.",
+  "image10": {
+    "src": "https://i.pravatar.cc/100?img=59",
+    "alt": "",
+    "title": null,
+    "width": 36,
+    "height": 36,
+    "loading": "lazy"
+  },
+  "text108": "Questions, answered",
+  "text109": "Before you give",
+  "link19": {
+    "text": "Read the full policies",
+    "href": "/policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text110": "Free to start",
+  "text111": "Need help raising funds?",
+  "text112": "Tell us the need and we will help you shape the story, build the budget and get verified. You keep control of the money and the updates.",
+  "link20": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Talk on WhatsApp",
+    "href": "https://wa.me/8801817807594?text=Hi%2C%20I%20need%20help%20starting%20a%20fundraiser",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text113": "What you will need",
+  "text114": "Your phone number and relationship to the beneficiary",
+  "text115": "A clear goal, deadline and spending plan",
+  "text116": "NID, medical or school papers to send on WhatsApp",
+  "text117": "A bank or mobile banking number in the organiser's name",
+  "image11": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text118": "Shokti",
+  "text119": "A verified crowdfunding platform for the things that cannot wait — treatment, tuition, a dry roof after the flood. Built in Dhaka, run by people who answer the phone.",
+  "text120": "Explore",
+  "link22": {
+    "text": "Medical campaigns",
+    "href": "/?category=medical#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Education campaigns",
+    "href": "/?category=education#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Emergency relief",
+    "href": "/?category=emergency#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Community projects",
+    "href": "/?category=community#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Animals",
+    "href": "/?category=animals#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Small business",
+    "href": "/?category=business#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text121": "For organisers",
+  "link28": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "How verification works",
+    "href": "/#trust",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Fund release policy",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Writing a good story",
+    "href": "/start#tips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Organiser terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text122": "Help",
+  "link33": {
+    "text": "How to contribute",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Your contribution",
+    "href": "/contribute",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Refund policy",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Frequently asked",
+    "href": "/#stories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "Privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text123": "Contact",
+  "text124": "+880 1817 807594",
+  "text125": "WhatsApp — fastest reply",
+  "link38": {
+    "text": "+880 1817 807594",
+    "href": "tel:+8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link39": {
+    "text": "hello@shokti.org",
+    "href": "mailto:hello@shokti.org",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text126": "House 18, Road 7,",
+  "text127": "Dhanmondi, Dhaka 1205",
+  "text128": "Sat–Thu, 10am–7pm",
+  "text129": "Start",
+  "text130": "Verify",
+  "text131": "Share",
+  "text132": "Collect",
+  "text133": "Update",
+  "link40": {
+    "text": "Campaign update policy",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text134": "Get campaign updates on WhatsApp",
+  "text135": "One message a week. Verified progress, no forwards, no spam.",
+  "link41": {
+    "text": "Join the list",
+    "href": "https://wa.me/8801817807594?text=Hi%2C%20please%20add%20me%20to%20the%20weekly%20campaign%20updates",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text136": "2026",
+  "text137": "Shokti. Built in Dhaka. All campaign images used with permission.",
+  "link42": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link43": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link44": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link45": {
+    "text": "Updates",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text138": "bKash",
+  "text139": "Nagad",
+  "text140": "Rocket",
+  "text141": "Bank",
+  "link46": {
+    "text": "Back to top",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

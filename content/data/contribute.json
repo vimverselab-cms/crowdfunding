@@ -1,0 +1,363 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Every campaign manually verified",
+  "text2": "100% of your gift reaches the campaign",
+  "text3": "Receipts posted after every spend",
+  "text4": "Updates straight to WhatsApp",
+  "text5": "Every campaign manually verified",
+  "text6": "100% of your gift reaches the campaign",
+  "text7": "Receipts posted after every spend",
+  "text8": "Updates straight to WhatsApp",
+  "image1": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "image2": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text9": "Shokti",
+  "text10": "Small gifts. Big change.",
+  "link2": {
+    "text": "Explore",
+    "href": "/#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Categories",
+    "href": "/#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Stories",
+    "href": "/#stories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text11": "Bag",
+  "text12": "0",
+  "link6": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image3": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "image4": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text13": "Shokti",
+  "link7": {
+    "text": "Explore campaigns",
+    "href": "/#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Browse by cause",
+    "href": "/#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Success stories",
+    "href": "/#stories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Ask us on WhatsApp",
+    "href": "https://wa.me/8801817807594?text=Hi%2C%20I%20want%20to%20know%20about%20fundraising",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text14": "Switch theme",
+  "link14": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Explore",
+    "href": "/#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text15": "Contribute",
+  "text16": "Opening your bag…",
+  "text17": "If this stays here, add a campaign from the explore page first.",
+  "image5": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text18": "Shokti",
+  "text19": "A verified crowdfunding platform for the things that cannot wait — treatment, tuition, a dry roof after the flood. Built in Dhaka, run by people who answer the phone.",
+  "text20": "Explore",
+  "link16": {
+    "text": "Medical campaigns",
+    "href": "/?category=medical#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Education campaigns",
+    "href": "/?category=education#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Emergency relief",
+    "href": "/?category=emergency#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Community projects",
+    "href": "/?category=community#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Animals",
+    "href": "/?category=animals#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Small business",
+    "href": "/?category=business#explore",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text21": "For organisers",
+  "link22": {
+    "text": "Start a campaign",
+    "href": "/start",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "How verification works",
+    "href": "/#trust",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Fund release policy",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Writing a good story",
+    "href": "/start#tips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Organiser terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text22": "Help",
+  "link27": {
+    "text": "How to contribute",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Your contribution",
+    "href": "/contribute",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Refund policy",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Frequently asked",
+    "href": "/#stories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text23": "Contact",
+  "text24": "+880 1817 807594",
+  "text25": "WhatsApp — fastest reply",
+  "link32": {
+    "text": "+880 1817 807594",
+    "href": "tel:+8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "hello@shokti.org",
+    "href": "mailto:hello@shokti.org",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text26": "House 18, Road 7,",
+  "text27": "Dhanmondi, Dhaka 1205",
+  "text28": "Sat–Thu, 10am–7pm",
+  "text29": "Start",
+  "text30": "Verify",
+  "text31": "Share",
+  "text32": "Collect",
+  "text33": "Update",
+  "link34": {
+    "text": "Campaign update policy",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text34": "Get campaign updates on WhatsApp",
+  "text35": "One message a week. Verified progress, no forwards, no spam.",
+  "link35": {
+    "text": "Join the list",
+    "href": "https://wa.me/8801817807594?text=Hi%2C%20please%20add%20me%20to%20the%20weekly%20campaign%20updates",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text36": "2026",
+  "text37": "Shokti. Built in Dhaka. All campaign images used with permission.",
+  "link36": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link38": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link39": {
+    "text": "Updates",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text38": "bKash",
+  "text39": "Nagad",
+  "text40": "Rocket",
+  "text41": "Bank",
+  "link40": {
+    "text": "Back to top",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

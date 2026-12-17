@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Shokti">
+  <defs>
+    <linearGradient id="shokti-g" x1="4" y1="2" x2="45" y2="47" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F46E5"/>
+      <stop offset=".58" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="14" fill="url(#shokti-g)"/>
+  <path d="M24 36.2c-.5 0-.9-.17-1.26-.46C15.1 29.4 11.8 26 11.8 21.5c0-3.35 2.62-5.95 5.9-5.95 2.1 0 4.05 1.08 6.3 3.34 2.25-2.26 4.2-3.34 6.3-3.34 3.28 0 5.9 2.6 5.9 5.95 0 4.5-3.3 7.9-10.94 14.24-.36.29-.76.46-1.26.46Z" fill="#fff"/>
+  <circle cx="36" cy="12" r="3.1" fill="#FACC15"/>
+  <path d="M36 15.1v3.2M36 8.7V6" stroke="#FEF9C3" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

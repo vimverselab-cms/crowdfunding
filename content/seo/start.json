@@ -1,0 +1,26 @@
+{
+  "title": "Start a campaign — Shokti",
+  "description": "Request a verified campaign on Shokti in five steps. Tell us who needs help, set a goal and budget, then send your documents on WhatsApp for review within 48 hours.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/6647027/pexels-photo-6647027.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Start a campaign — Shokti",
+    "description": "Five steps, one WhatsApp message. Our team verifies your documents within 48 hours.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Start a campaign — Shokti",
+    "description": "Request a verified campaign in five steps."
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFFFFF\" id=\"meta-theme-color\">"
+  ]
+}
